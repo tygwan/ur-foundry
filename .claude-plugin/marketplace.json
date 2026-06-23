@@ -1,0 +1,16 @@
+{
+  "name": "ur-foundry",
+  "description": "Request-to-task runtime for Claude Code and Codex.",
+  "owner": {
+    "name": "tygwan",
+    "url": "https://github.com/tygwan"
+  },
+  "plugins": [
+    {
+      "name": "ur-foundry",
+      "description": "Forge incomplete requests into approved and verified development tasks.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

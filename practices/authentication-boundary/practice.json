@@ -1,0 +1,32 @@
+{
+  "id": "authentication-boundary",
+  "version": "0.1.0",
+  "title": "Authentication boundary",
+  "supported_stacks": ["web", "mobile", "api", "desktop"],
+  "activation_conditions": {
+    "areas": ["security-privacy", "backend-api", "frontend"],
+    "keywords": ["auth", "oauth", "jwt", "session", "login", "permission", "role"]
+  },
+  "questions": [
+    "Where is identity established and where is authorization enforced?",
+    "What happens for expired, revoked, or replayed credentials?"
+  ],
+  "repository_evidence": [
+    "Authentication middleware",
+    "Authorization policy and session storage"
+  ],
+  "pre_implementation_checks": [
+    "Trust boundaries and credential lifetime are explicit.",
+    "Authorization is enforced server-side at the protected resource."
+  ],
+  "post_implementation_checks": [
+    "Negative authorization cases are tested.",
+    "Secrets and credentials do not appear in logs or task artifacts."
+  ],
+  "failure_patterns": ["Client-only authorization", "Authentication confused with authorization"],
+  "exceptions": [],
+  "source_tasks": [],
+  "confidence": "bundled-baseline",
+  "last_verified_at": "2026-06-24",
+  "status": "active"
+}

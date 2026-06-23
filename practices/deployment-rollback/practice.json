@@ -1,0 +1,32 @@
+{
+  "id": "deployment-rollback",
+  "version": "0.1.0",
+  "title": "Deployment and rollback",
+  "supported_stacks": ["cloud", "web", "backend", "data-pipeline"],
+  "activation_conditions": {
+    "areas": ["infrastructure-operations", "compatibility", "database"],
+    "keywords": ["deploy", "release", "production", "rollback", "terraform", "worker", "lambda"]
+  },
+  "questions": [
+    "What is the deployment order and observable health signal?",
+    "Which changes cannot be rolled back after data or traffic moves?"
+  ],
+  "repository_evidence": [
+    "Deployment workflow",
+    "Environment and rollback runbooks"
+  ],
+  "pre_implementation_checks": [
+    "The rollout has an abort condition and owner.",
+    "Configuration and secret changes are included in scope."
+  ],
+  "post_implementation_checks": [
+    "Health checks prove the new path under real deployment conditions.",
+    "Rollback or forward-fix steps are documented and tested where feasible."
+  ],
+  "failure_patterns": ["Code deploy separated from required configuration", "Rollback assumes reversible schema"],
+  "exceptions": [],
+  "source_tasks": [],
+  "confidence": "bundled-baseline",
+  "last_verified_at": "2026-06-24",
+  "status": "active"
+}

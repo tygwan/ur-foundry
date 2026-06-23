@@ -1,0 +1,32 @@
+{
+  "id": "api-contract-compatibility",
+  "version": "0.1.0",
+  "title": "API contract compatibility",
+  "supported_stacks": ["web", "mobile", "api", "integration"],
+  "activation_conditions": {
+    "areas": ["backend-api", "compatibility", "frontend"],
+    "keywords": ["api", "endpoint", "contract", "client", "webhook", "graphql", "grpc"]
+  },
+  "questions": [
+    "Which producers and consumers can deploy independently?",
+    "Which fields, status codes, or ordering guarantees are public contracts?"
+  ],
+  "repository_evidence": [
+    "API schema or router definitions",
+    "Generated and handwritten clients"
+  ],
+  "pre_implementation_checks": [
+    "Breaking and additive changes are classified.",
+    "All known consumers are included in the impact map."
+  ],
+  "post_implementation_checks": [
+    "Contract tests cover old and new clients where required.",
+    "Generated artifacts and documentation match the implementation."
+  ],
+  "failure_patterns": ["Server-only update", "Silent response-shape change"],
+  "exceptions": [],
+  "source_tasks": [],
+  "confidence": "bundled-baseline",
+  "last_verified_at": "2026-06-24",
+  "status": "active"
+}

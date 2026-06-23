@@ -1,0 +1,32 @@
+{
+  "id": "data-migration-safety",
+  "version": "0.1.0",
+  "title": "Data migration safety",
+  "supported_stacks": ["database", "backend", "data-pipeline"],
+  "activation_conditions": {
+    "areas": ["database", "infrastructure-operations"],
+    "keywords": ["migration", "schema", "backfill", "database", "sql"]
+  },
+  "questions": [
+    "Is the change backward compatible during mixed-version deployment?",
+    "What is the rollback or forward-fix path after partial execution?"
+  ],
+  "repository_evidence": [
+    "Schema and migration history",
+    "Production deployment ordering"
+  ],
+  "pre_implementation_checks": [
+    "Data loss and lock duration risks are named.",
+    "Expand-migrate-contract ordering is considered."
+  ],
+  "post_implementation_checks": [
+    "Migration is tested against representative data.",
+    "Rollback or recovery instructions are executable."
+  ],
+  "failure_patterns": ["Destructive migration before code rollout", "Unbounded backfill transaction"],
+  "exceptions": [],
+  "source_tasks": [],
+  "confidence": "bundled-baseline",
+  "last_verified_at": "2026-06-24",
+  "status": "active"
+}

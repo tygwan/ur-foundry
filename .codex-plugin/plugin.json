@@ -1,0 +1,28 @@
+{
+  "name": "ur-foundry",
+  "version": "0.1.0",
+  "description": "Compiles incomplete user requests into approved, traceable, verified development tasks.",
+  "author": {
+    "name": "tygwan",
+    "url": "https://github.com/tygwan"
+  },
+  "homepage": "https://github.com/tygwan/ur-foundry",
+  "repository": "https://github.com/tygwan/ur-foundry",
+  "license": "MIT",
+  "keywords": ["task-runtime", "planning", "verification", "traceability"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "UR Foundry",
+    "shortDescription": "Forge requests into verified development tasks.",
+    "longDescription": "UR Foundry turns incomplete user requests into scoped task contracts, approved plans, guarded implementation, verification evidence, and reusable practice knowledge.",
+    "developerName": "tygwan",
+    "category": "Productivity",
+    "capabilities": ["Instructions", "Lifecycle hooks", "Local task storage"],
+    "websiteURL": "https://github.com/tygwan/ur-foundry",
+    "defaultPrompt": [
+      "Start a traced development task.",
+      "Resume the active UR Foundry task.",
+      "Inspect the current task contract."
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ur-foundry",
+  "version": "0.1.0",
+  "description": "Compiles incomplete user requests into approved, traceable, verified development tasks.",
+  "author": {
+    "name": "tygwan",
+    "url": "https://github.com/tygwan"
+  },
+  "homepage": "https://github.com/tygwan/ur-foundry",
+  "repository": "https://github.com/tygwan/ur-foundry",
+  "license": "MIT",
+  "keywords": ["task-runtime", "planning", "verification", "traceability"],
+  "hooks": "./hooks/hooks.json"
+}

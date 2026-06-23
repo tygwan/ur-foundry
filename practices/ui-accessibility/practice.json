@@ -1,0 +1,32 @@
+{
+  "id": "ui-accessibility",
+  "version": "0.1.0",
+  "title": "UI accessibility",
+  "supported_stacks": ["web", "mobile", "desktop"],
+  "activation_conditions": {
+    "areas": ["ui-ux", "frontend"],
+    "keywords": ["ui", "form", "modal", "screen", "layout", "accessibility", "mobile"]
+  },
+  "questions": [
+    "What are the keyboard, screen-reader, focus, and error states?",
+    "How does the layout behave at supported viewport and text sizes?"
+  ],
+  "repository_evidence": [
+    "Existing design system primitives",
+    "Accessibility and visual test setup"
+  ],
+  "pre_implementation_checks": [
+    "Native platform controls are considered before custom widgets.",
+    "Loading, empty, error, disabled, and success states are specified."
+  ],
+  "post_implementation_checks": [
+    "Keyboard/focus behavior and accessible names are verified.",
+    "Responsive behavior is checked on representative sizes."
+  ],
+  "failure_patterns": ["Mouse-only interaction", "Custom control replacing a sufficient native control"],
+  "exceptions": [],
+  "source_tasks": [],
+  "confidence": "bundled-baseline",
+  "last_verified_at": "2026-06-24",
+  "status": "active"
+}

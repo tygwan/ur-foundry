@@ -1,0 +1,32 @@
+{
+  "id": "change-safety",
+  "version": "0.1.0",
+  "title": "Change safety",
+  "supported_stacks": ["all"],
+  "activation_conditions": {
+    "areas": ["tests-documentation"],
+    "keywords": ["change", "fix", "implement", "refactor"]
+  },
+  "questions": [
+    "What observable behavior must change?",
+    "What must explicitly remain unchanged?"
+  ],
+  "repository_evidence": [
+    "Existing implementation path",
+    "Current tests and verification commands"
+  ],
+  "pre_implementation_checks": [
+    "Every planned file maps to an approved success criterion.",
+    "The task contract names explicit non-scope."
+  ],
+  "post_implementation_checks": [
+    "The diff contains no unrelated cleanup.",
+    "Focused verification proves the requested behavior."
+  ],
+  "failure_patterns": ["Drive-by refactoring", "Success criteria stated as make it work"],
+  "exceptions": [],
+  "source_tasks": [],
+  "confidence": "bundled-baseline",
+  "last_verified_at": "2026-06-24",
+  "status": "active"
+}

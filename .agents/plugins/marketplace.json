@@ -1,0 +1,21 @@
+{
+  "name": "ur-foundry",
+  "interface": {
+    "displayName": "UR Foundry"
+  },
+  "plugins": [
+    {
+      "name": "ur-foundry",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tygwan/ur-foundry.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

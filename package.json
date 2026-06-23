@@ -1,0 +1,17 @@
+{
+  "name": "ur-foundry",
+  "version": "0.1.0",
+  "description": "A host-portable task runtime for Claude Code and Codex.",
+  "type": "module",
+  "bin": {
+    "urf": "./bin/urf.mjs"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 tests/*.test.mjs",
+    "check": "node --disable-warning=ExperimentalWarning --check bin/urf.mjs && node --disable-warning=ExperimentalWarning --test --test-concurrency=1 tests/*.test.mjs"
+  },
+  "license": "MIT"
+}
